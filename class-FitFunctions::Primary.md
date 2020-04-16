@@ -8,13 +8,15 @@ See also: [class Fitfunction](../wiki/class-FitFunctions)
 
 ## Contents
 
-* [function Gaus](#Gaus)
+### Functions
 
-* [function Pol1](#Pol1)
+* Double_t [Gaus](#Gaus)
 
-* [function Exp](#Exp)
+* Double_t [Pol1](#Pol1)
 
-* [function CrystalBall](#CrystalBall)
+* Double_t [Exp](#Exp)
+
+* Double_t [CrystalBall](#CrystalBall)
 
 ## Functions details
 
