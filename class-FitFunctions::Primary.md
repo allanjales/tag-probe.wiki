@@ -34,12 +34,20 @@ Parameters:
 
 `par = [a, b]`
 
-Form:
+![Function Pol1 form](http://latex2png.com/pngs/920bdf1f51a457b76739b06e84e4cedd.png)
 
 ### Exp
 
 `static Double_t Exp(Double_t *x, Double_t *par)`
 
+Parameters:
+
+`par = [height, width]`
+
 ### CrystalBall
 
 `static Double_t CrystalBall(Double_t *x, Double_t *par)`
+
+Parameters:
+
+`par = [alpha, n, mean, sigma, yield]`
