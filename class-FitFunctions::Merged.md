@@ -8,11 +8,13 @@ See also: [class FitFunctions::Primary](../wiki/class-FitFunctions::Primary)
 
 ## Contents
 
-* [function Signal_InvariantMassAll](#Signal_InvariantMassAll)
+### Functions
 
-* [function Background_InvariantMassAll](#Background_InvariantMassAll)
+* Double_t [Signal_InvariantMassAll](#Signal_InvariantMassAll)
 
-* [function FFit_InvariantMassAll](#FFit_InvariantMassAll)
+* Double_t [Background_InvariantMassAll](#Background_InvariantMassAll)
+
+* Double_t [FFit_InvariantMassAll](#FFit_InvariantMassAll)
 
 ## Functions details
 
