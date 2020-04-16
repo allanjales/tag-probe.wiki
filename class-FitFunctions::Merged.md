@@ -24,6 +24,12 @@ See also: [class FitFunctions::Primary](../wiki/class-FitFunctions::Primary)
 static Double_t Signal_InvariantMassAll(Double_t *x, Double_t *par)
 ```
 
+Form:
+
+[Gaus](../wiki/class-FitFunctions::Primary#Gaus)
++
+[CrystalBall](../wiki/class-FitFunctions::Primary#CrystalBall)
+
 Parameters:
 
 `par = [height, position, sigma, alpha, n, mean, sigma, yield]`
@@ -34,6 +40,12 @@ Parameters:
 static Double_t Background_InvariantMassAll(Double_t *x, Double_t *par)
 ```
 
+Form:
+
+[Exp](../wiki/class-FitFunctions::Primary#Exp)
++
+[Exp](../wiki/class-FitFunctions::Primary#Exp)
+
 Parameters:
 
 `par = [a1, b1, a2, b2]`
@@ -43,6 +55,16 @@ Parameters:
 ```cpp
 static Double_t FFit_InvariantMassAll(Double_t *x, Double_t *par)
 ```
+
+Form:
+
+[Gaus](../wiki/class-FitFunctions::Primary#Gaus)
++
+[CrystalBall](../wiki/class-FitFunctions::Primary#CrystalBall)
++
+[Exp](../wiki/class-FitFunctions::Primary#Exp)
++
+[Exp](../wiki/class-FitFunctions::Primary#Exp)
 
 Parameters:
 
