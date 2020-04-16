@@ -4,7 +4,7 @@
 
 This class is holding primary fit functions for histograms.
 
-See also: [class Fitfunction](https://github.com/allanjales/tag-probe/wiki/class-FitFunctions)
+See also: [class Fitfunction](../wiki/class-FitFunctions)
 
 ## Contents
 
