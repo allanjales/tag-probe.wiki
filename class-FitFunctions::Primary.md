@@ -8,10 +8,38 @@ See also: [class Fitfunction](https://github.com/allanjales/tag-probe/wiki/class
 
 ## Contents
 
-* [function Gaus](https://github.com/allanjales/tag-probe/wiki/function-Gaus/)
+* [function Gaus](#Gaus)
 
-* [function Pol1](https://github.com/allanjales/tag-probe/wiki/function-Pol1/)
+* [function Pol1](#Pol1)
 
-* [function Exp](https://github.com/allanjales/tag-probe/wiki/function-Exp/)
+* [function Exp](#Exp)
 
-* [function CrystalBall](https://github.com/allanjales/tag-probe/wiki/function-CrystalBall/)
+* [function CrystalBall](#CrystalBall)
+
+## Functions details
+
+### Gaus
+
+`static Double_t Gaus(Double_t *x, Double_t *par)`
+
+Parameters:
+
+`par = [height, position, sigma]`
+
+### Pol1
+
+`static Double_t Pol1(Double_t *x, Double_t *par)`
+
+Parameters:
+
+`par = [a, b]`
+
+Form:
+
+### Exp
+
+`static Double_t Exp(Double_t *x, Double_t *par)`
+
+### CrystalBall
+
+`static Double_t CrystalBall(Double_t *x, Double_t *par)`
