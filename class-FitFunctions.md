@@ -8,4 +8,4 @@ This class is holding all fit functions for histograms.
 
 * [class Primary](../class-FitFunctions::Primary)
 
-* [class Merged](../class-FitFunctions::Merged/)
+* [class Merged](../class-FitFunctions::Merged)
