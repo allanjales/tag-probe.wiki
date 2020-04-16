@@ -6,6 +6,8 @@ This class is holding all fit functions for histograms.
 
 ## Contents
 
-* [class Primary](../wiki/class-FitFunctions::Primary)
+### Classes
 
-* [class Merged](../wiki/class-FitFunctions::Merged)
+* [Primary](../wiki/class-FitFunctions::Primary)
+
+* [Merged](../wiki/class-FitFunctions::Merged)
