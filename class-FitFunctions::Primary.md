@@ -20,7 +20,9 @@ See also: [class Fitfunction](https://github.com/allanjales/tag-probe/wiki/class
 
 ### Gaus
 
-`static Double_t Gaus(Double_t *x, Double_t *par)`
+```cpp
+static Double_t Gaus(Double_t *x, Double_t *par)
+```
 
 Parameters:
 
@@ -28,7 +30,9 @@ Parameters:
 
 ### Pol1
 
-`static Double_t Pol1(Double_t *x, Double_t *par)`
+```cpp
+static Double_t Pol1(Double_t *x, Double_t *par)
+```
 
 Parameters:
 
@@ -38,7 +42,9 @@ Parameters:
 
 ### Exp
 
-`static Double_t Exp(Double_t *x, Double_t *par)`
+```cpp
+static Double_t Exp(Double_t *x, Double_t *par)
+```
 
 Parameters:
 
@@ -46,7 +52,9 @@ Parameters:
 
 ### CrystalBall
 
-`static Double_t CrystalBall(Double_t *x, Double_t *par)`
+```cpp
+static Double_t CrystalBall(Double_t *x, Double_t *par)
+```
 
 Parameters:
 
