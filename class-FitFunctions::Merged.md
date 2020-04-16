@@ -24,7 +24,7 @@ static Double_t Signal_InvariantMassAll(Double_t *x, Double_t *par)
 
 Parameters:
 
-`par = [height, position, sigma]`
+`par = [height, position, sigma, alpha, n, mean, sigma, yield]`
 
 ### Background_InvariantMassAll
 
@@ -34,7 +34,7 @@ static Double_t Background_InvariantMassAll(Double_t *x, Double_t *par)
 
 Parameters:
 
-`par = [a, b]`
+`par = [a1, b1, a2, b2]`
 
 ### FFit_InvariantMassAll
 
@@ -44,4 +44,4 @@ static Double_t FFit_InvariantMassAll(Double_t *x, Double_t *par)
 
 Parameters:
 
-`par = [height, width]`
+`par = [height, position, sigma, alpha, n, mean, sigma, yield, a1, b1, a2, b2]`
