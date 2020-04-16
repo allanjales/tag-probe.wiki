@@ -6,6 +6,6 @@ This class is holding all fit functions for histograms.
 
 ## Contents
 
-* [class Primary](https://github.com/allanjales/tag-probe/wiki/class-FitFunctions::Primary/)
+* [class Primary](../class-FitFunctions::Primary)
 
-* [class Merged](https://github.com/allanjales/tag-probe/wiki/class-FitFunctions::Merged/)
+* [class Merged](../class-FitFunctions::Merged/)
